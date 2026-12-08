@@ -1,0 +1,2 @@
+file_name,trend,seasonal,stationary,pattern,shifting,dataset_name,train_lens,test_lens,time_steps,if_univariate,size,type_value,anomaly_rate
+CICIDS.csv,,,,,,CICIDS,85115,85116,170231,False,large,,0.012806128

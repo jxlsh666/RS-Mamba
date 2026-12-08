@@ -1,0 +1,2 @@
+file_name,trend,seasonal,stationary,pattern,shifting,dataset_name,train_lens,test_lens,time_steps,if_univariate,size,type_value,anomaly_rate
+GECCO.csv,,,,,,GECCO,69260,69261,138521,False,large,,0.012460205

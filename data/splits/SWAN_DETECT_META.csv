@@ -1,0 +1,2 @@
+file_name,trend,seasonal,stationary,pattern,shifting,dataset_name,train_lens,test_lens,time_steps,if_univariate,size,type_value,anomaly_rate
+SWAN.csv,,,,,,SWAN,60000,60000,120000,False,large,,0.238

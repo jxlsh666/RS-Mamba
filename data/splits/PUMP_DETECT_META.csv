@@ -1,0 +1,2 @@
+file_name,trend,seasonal,stationary,pattern,shifting,dataset_name,train_lens,test_lens,time_steps,if_univariate,size,type_value,anomaly_rate
+PUMP.csv,,,,,,PUMP,76901,143401,220302,False,large,,0.065401131
